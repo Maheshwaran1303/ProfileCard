@@ -1,0 +1,17 @@
+.profile-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.profile-card:hover {
+  transform: scale(1.05);
+}
+
+.profile-age {
+  font-size: 18px;
+  color: #555;
+}
+
+.profile-location {
+  font-size: 16px;
+  color: #777;
+}
